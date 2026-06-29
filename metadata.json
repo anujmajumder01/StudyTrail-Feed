@@ -1,0 +1,6 @@
+{
+  "name": "StudyTrail",
+  "description": "A dark-themed study-tracking and social update feed for students to share their academic journeys, materials, and highlights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
